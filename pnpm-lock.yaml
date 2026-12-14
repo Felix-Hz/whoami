@@ -207,8 +207,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       groq:
-        specifier: ^6.27.0
-        version: 6.27.0
+        specifier: ^7.0.0
+        version: 7.0.0
       preact-render-to-string:
         specifier: ^6.8.3
         version: 6.8.3(preact@11.3.0)
@@ -4414,6 +4414,10 @@ packages:
   groq@6.27.0:
     resolution: {integrity: sha512-RVXNmIBeFBAaMS3/NVs1hbS40kvIMqrWeUUXpxtY/FFC53raKQ/R9Inirb1ySgeWSDbmIg0M8dg2rHRcadnFmg==}
     engines: {node: '>=22.12'}
+
+  groq@7.0.0:
+    resolution: {integrity: sha512-xqYVaQTR9CpJUyI6Pt+cXC8D7Rck8Prxhm31bw74xreYtH0qV+FUKQuoJU6cRJ9anZ8qM807xk/kkNorCLf8ig==}
+    engines: {node: '>=22.21'}
 
   gunzip-maybe@1.4.2:
     resolution: {integrity: sha512-4haO1M4mLO91PW57BMsDFf75UmwoRX0GkdD+Faw+Lr+r/OZrOCS0pIBwOL1xCKQqnQzbNFGgK2V2CpBUPeFNTw==}
@@ -11349,6 +11353,8 @@ snapshots:
       obug: 2.2.1
 
   groq@6.27.0: {}
+
+  groq@7.0.0: {}
 
   gunzip-maybe@1.4.2:
     dependencies:
